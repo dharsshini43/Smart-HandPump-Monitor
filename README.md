@@ -1,2 +1,7 @@
-# Smart-HandPump-Monitor
-IoT-based monitoring system for early fault detection in public hand-pumps to improve rural water management.
+## 💻 Code Implementation
+The embedded system program for monitoring flow and vibration sensors is included in this repository.
+
+## 🚀 Future Enhancements
+- GSM alert system
+- Cloud-based IoT monitoring
+- Mobile app integration
